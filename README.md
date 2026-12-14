@@ -33,6 +33,11 @@ Presented at the 17th International Conference on Science and Innovative Enginee
 <img width="890" height="403" alt="Gesture to malayalam Text and Audio Output" src="https://github.com/user-attachments/assets/754e9c81-cd3c-4da3-b97d-774e30b6f357" />
 <img width="512" height="363" alt="ISL Gesture" src="https://github.com/user-attachments/assets/dc0ec521-4878-4aad-9d68-aff9d43ad856" />
 
+## Credits
+The sign animation module (`sign_animation` folder) is based on [Sign Translate](https://github.com/sign/translate) by Amit Moryossef, licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). It is used here for non-commercial, educational purposes and remains under that licence.
+
+Changes made by our team: connected it to our Django app
+
 
 
 
