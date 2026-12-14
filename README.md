@@ -13,6 +13,9 @@ A real-time system that recognises Indian Sign Language (ISL) gestures and conve
 ## Tools used
 Python, MediaPipe, Django, machine learning, text-to-speech
 
+## Model file
+Download `isl_model.pkl` from (https://drive.google.com/file/d/11mNbTBsMNYS_AA0aX5dffw7zBtLKVUEk/view?usp=sharing).
+
 ## Results
 The gesture classification model achieved about 87% training accuracy.
 
