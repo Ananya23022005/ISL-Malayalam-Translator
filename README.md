@@ -16,6 +16,9 @@ Python, MediaPipe, Django, machine learning, text-to-speech
 ## Model file
 Download `isl_model.pkl` from (https://drive.google.com/file/d/11mNbTBsMNYS_AA0aX5dffw7zBtLKVUEk/view?usp=sharing).
 
+## Dataset
+The gesture features used for training are available on (https://drive.google.com/file/d/1yYfWeXqLADMxpNAlaABcGFPwtyXzFK12/view?usp=sharing).
+
 ## Results
 The gesture classification model achieved about 87% training accuracy.
 
