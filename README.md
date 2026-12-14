@@ -38,6 +38,21 @@ The sign animation module (`sign_animation` folder) is based on [Sign Translate]
 
 Changes made by our team: connected it to our Django app
 
+## How to run (Windows)
+```
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
+```
+
+For the sign animation module, run this once from the project folder:
+```
+cd sign_animation
+npm install
+```
+
+An internet connection and a webcam are needed.
+
 
 
 
